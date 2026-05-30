@@ -1,16 +1,45 @@
-# React + Vite
+# 💼 Job Application Tracker (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ "Organize your job search like a pro — one application at a time."
 
-Currently, two official plugins are available:
+A modern and simple React app built with Vite to help users track their job applications efficiently with status updates and clean UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ Add job applications (Company & Role)
+- 📊 Track application status:
+  - Applied
+  - Interview
+  - Selected
+  - Rejected
+- 🗑️ Delete applications instantly
+- ⚡ Fast UI updates using React state
+- 📱 Fully responsive design
+- 🎨 Clean and modern interface
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- ⚛️ React (Vite)
+- ⚡ Vite (Fast build tool)
+- 💡 JavaScript (ES6+)
+- 🎨 CSS3
+- 🧠 React Hooks (useState)
+
+---
+
+## 📸 Preview
+
+<img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/20631b7c-60a7-4767-8114-e1ac7215df33" />
+
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/33890c6d-71c2-4639-bc0b-6788397382ea" />
+
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/f61c0531-26b8-4ff7-8c3a-8c1d3cb9877e" />
+
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/21005c69-3b78-44a7-818f-468f96dbaffa" />
+
+
+---
