@@ -1,0 +1,123 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #2a0f29, #1e293b);
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container */
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #cf00de;   
+  font-weight: bold;
+  position: relative;
+  top: -50px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+/* Add Button */
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #fc00ff, #00dbde);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  color: aliceblue;
+}
+
+/* Job List */
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Status badges */
+.status {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Status colors */
+.applied {
+  background: #3b82f6;
+}
+
+.interview {
+  background: #f59e0b;
+}
+
+.selected {
+  background: #22c55e;
+}
+
+.rejected {
+  background: #ef4444;
+}
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 10px;
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
